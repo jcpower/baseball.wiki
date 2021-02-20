@@ -31,7 +31,7 @@ I've read some of the best books on baseball statistics, odds, managing teams, a
 
 Timeline in Phases (as time in my busy schedule is relative and as a Project Manager I know dates are for suckers)
 
-Phase 1 - Discovery
+[Phase 1 - Database Discovery](https://github.com/jcpower/baseball/wiki/Phase-1---Database-Selection)
 > Goal: Find the right database and automated way to feed it game day data.
 > > Requirements
 > > > 1. Needs to be able to take in baseball stats via an API
