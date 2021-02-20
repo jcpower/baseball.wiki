@@ -42,7 +42,7 @@ Optional/Nice to Have
 Deliverables: 
 * Identify the right Database
 
-Phase 2 - Database Setup and and API Integration
+[Phase 2 - Database Setup and API Integration](https://github.com/jcpower/baseball/wiki/Phase-2---Database-Setup-and-API-Integration)
 > Goal: Setup the infrastructure and the API to get basic baseball stats flowing into the database
 
 Phase 3 - Import Excel formulas and replicate Solver and Regression functionality using the database functions or programmatically
