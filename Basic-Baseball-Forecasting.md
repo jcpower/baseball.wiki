@@ -56,3 +56,4 @@ Phase 6 - Mobile app variant
 
 Phase 7 - ???
 
+If you made it this far, watch the page in the upper right corner.  I'm not asking you to do anything at this point, but knowing there are people out there that are interested keeps me going.
