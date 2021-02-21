@@ -1,7 +1,7 @@
 # Summary/Purpose
 So I'm going to keep this simple and direct, I'm sure it'll mature over time.  
 
-I love baseball, 40+ years of loving baseball.  There honestly isn't a day in decades you where you could find me without something baseball related on me, or on the agenda for the day.  My problem is that my baseball knowledge and focus is everywhere on the subject.  I wanted a project that would help me focus it.  I also learned from reading biographies on my technological heroes that you really should have a side hobby that 
+I love baseball, 40+ years of loving baseball.  There honestly isn't a day in decades where you could find me without something baseball related on me, or on the agenda for the day.  My problem is that my baseball knowledge and focus is everywhere on the subject.  I wanted a project that would help me focus it.  I also learned from reading biographies on my technological heroes that you really should have a side hobby that 
 1. Focuses on a subject you love
 2. Gives you the ability to learn something new that will improve your current career goals
 3. Makes some money, even if it's just enough to support the hobby itself.
@@ -18,7 +18,7 @@ After playing DFS (Daily Fantasy Baseball) for a bit, and with old fashioned gam
 
 So what if I made watching baseball games an easy and passive way to make money?  That takes care of goals 1 & 3
 
-Now for 2(learn something), as a information technology professional the landscape is always changing.  There is always new skills to learn, new tools, new frameworks, and so on.  I personally need to become more knowledgeable on AWS.  So why don't I build an application, a database and a website hosted on AWS that allows me to skim enough money off games to pay for the infrastructure and the learning experience?  With the hopes it might gain enough that it can even pay for a few beers and tickets to the ballpark. 
+Now for 2(learn something), as an information technology professional the landscape is always changing.  There is always new skills to learn, new tools, new frameworks, and so on.  I personally need to become more knowledgeable on AWS.  So why don't I build an application, a database and a website hosted on AWS that allows me to skim enough money off games to pay for the infrastructure and the learning experience?  With the hopes it might gain enough that it can even pay for a few beers and tickets to the ballpark. 
 
 It also has the perk of teaching me about IAM policies,roles, cloud trails/watch, and so much more as I grow it.
 
@@ -35,8 +35,8 @@ Timeline in Phases (as time in my busy schedule is relative and as a Project Man
 > Goal: Find the right database and automated way to feed it game day data.
 > > Requirements
 > > > 1. Needs to be able to take in baseball stats via an API
-> > > 2. Needs to be able to allow excel formula like queries to it (numbers need to be added/subtracted/averaged/Sent through macros to get R^2 and its error value). See ZSD if you have the books, I've modified from it but you should look/read it to understand where I'm trying to head.
-> > > 3. Needs a way to perform the calculations that the "Solver" and do Regression analysis.
+> > > 2. Needs to be able to allow excel formula like queries to it (numbers need to be added/subtracted/averaged/Sent through macros to get R^2 and its error value). See ZSD model if you have the books, I've modified from it but you should look/read it to understand where I'm trying to head.
+> > > 3. Needs a way to perform the calculations that the "Solver" and do Regression analysis add ons for excel do.
 Optional/Nice to Have
 > Being able to export to excel in the right column and rows with the formulas either in place or making it easy to dump into the original sheets for validation.
 Deliverables: 
