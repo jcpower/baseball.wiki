@@ -6,3 +6,7 @@ So I've limited my focus to these.  If there are others or think I should disqua
 * Athena
 * Aurora
 * Amazon RDS (MySQL, PostGres, Maria)
+
+
+Update: 2/23
+So after some good discussion, we got to a point where I agree that Aurora is where we'll be going, but running local till we have something useful to share/use.  That has got us to Postgres to start.
